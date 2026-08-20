@@ -113,6 +113,3 @@ streamlit run app_dashboard.py
 ```
 
 ---
-
-## 📄 License
-Distributed under the MIT License. Feel free to fork, adjust batch limits, and share with your networks!
