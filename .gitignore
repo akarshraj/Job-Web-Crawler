@@ -1,0 +1,29 @@
+# === Sensitive Credentials & System Config ===
+.env
+.env.local
+config.ini
+secrets.py
+.idea/
+.vscode/
+
+# === Python Runtime Artifacts ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# === User Private Input Data (Keep private on GitHub) ===
+Akarsh_Raj_Resume.pdf
+bengaluru_records.xlsx
+
+# === Generated Pipeline Outputs ===
+parsed_profile.json
+Job_Match_Report.xlsx
+Final_Job_Match_Report.xlsx
+
+# === Operating System Cache Files ===
+.DS_Store
+Thumbs.db
